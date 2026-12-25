@@ -1,0 +1,7 @@
+ranking,customers,bought_again,share_of_future_sales
+Random choice,663,0.5631,0.2
+Last purchase date,663,0.7557,0.4782
+Number of orders,663,0.8959,0.6417
+Money spent,663,0.8567,0.6781
+RFM score,663,0.8989,0.6528
+Logistic regression,663,0.8944,0.6475

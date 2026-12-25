@@ -1,0 +1,37 @@
+{
+  "data": {
+    "raw_lines": 541909,
+    "clean_lines": 531172,
+    "exact_copies": 5268,
+    "lines_without_customer": 135080
+  },
+  "net_sales": 9770919.71,
+  "cancelled": 475901.16000000003,
+  "orders": 19773,
+  "net_sales_without_customer": 1505442.78,
+  "customers": 4334,
+  "customers_with_2_or_more_orders": 0.6527457314259345,
+  "backtest": {
+    "cutoff": "2011-09-01",
+    "end": "2011-12-01",
+    "customers": 3314,
+    "bought_again": 0.5630657815328908
+  },
+  "test_plan": {
+    "segment": "Good but leaving",
+    "base_rate": 0.5965909090909091,
+    "sales_per_buyer": 762.9301904761904,
+    "customers_today": 282,
+    "group_size": {
+      "+5 points": 1476,
+      "+10 points": 358,
+      "+15 points": 153,
+      "+20 points": 82
+    },
+    "ASSUMPTIONS_not_from_data": {
+      "cost_per_contact_gbp": 5.0,
+      "margin": 0.3
+    },
+    "break_even_uplift": 0.02184559855504473
+  }
+}
